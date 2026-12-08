@@ -52,11 +52,16 @@ export default {
           '0%, 100%': { opacity: '0.4' },
           '50%': { opacity: '0.9' },
         },
+        'ken-burns': {
+          '0%': { transform: 'scale(1.04) translate3d(0, 0, 0)' },
+          '100%': { transform: 'scale(1.14) translate3d(-1.5%, -1.5%, 0)' },
+        },
       },
       animation: {
         'fade-up': 'fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both',
         shimmer: 'shimmer 6s linear infinite',
         'pulse-slow': 'pulse-slow 5s ease-in-out infinite',
+        'ken-burns': 'ken-burns 28s ease-in-out infinite alternate',
       },
     },
   },

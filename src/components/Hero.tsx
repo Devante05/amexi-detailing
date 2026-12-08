@@ -5,21 +5,25 @@ export default function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden">
       {/* ===== HERO BACKGROUND =====
-          Drop your Higgsfield image at: public/hero-bg.jpg
-          It renders full-bleed behind the dark gradient overlays below.
-          If the file is missing, the layered gradients still look great. */}
+          Full-bleed Higgsfield render with a slow cinematic drift.
+          The overlays keep the headline legible on the left while letting
+          the cars read on the right. Replace public/hero-bg.jpg to update. */}
       <div
-        className="absolute inset-0 -z-20 bg-ink-900 bg-cover bg-center"
+        className="absolute inset-0 -z-20 animate-ken-burns bg-ink-900 bg-cover bg-center will-change-transform"
         style={{ backgroundImage: "url('/hero-bg.jpg')" }}
         aria-hidden="true"
       />
       {/* Readability + mood overlays */}
       <div
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-ink-950 via-ink-950/85 to-ink-950/30"
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-ink-950 via-ink-950/80 to-ink-950/10"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-transparent to-ink-950/60"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-transparent to-ink-950/80"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute inset-0 -z-10 bg-[radial-gradient(120%_80%_at_50%_38%,transparent_28%,rgba(6,7,8,0.68)_100%)]"
         aria-hidden="true"
       />
       <div
