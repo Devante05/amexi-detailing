@@ -27,7 +27,7 @@ export default function Hero() {
         aria-hidden="true"
       />
       <div
-        className="absolute -right-32 top-1/3 -z-10 h-96 w-96 rounded-full bg-azure/20 blur-[120px] animate-pulse-slow"
+        className="absolute -right-32 top-1/3 -z-10 h-96 w-96 rounded-full bg-crimson/20 blur-[120px] animate-pulse-slow"
         aria-hidden="true"
       />
 
