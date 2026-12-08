@@ -36,6 +36,8 @@ export const company = {
   emailHref: 'mailto:hello@amexidetailing.com',
   serviceArea: 'Serving the metro area — we come to you',
   hours: 'Mon–Sat · 8:00am – 7:00pm',
+  instagram: 'https://www.instagram.com/amexidetailing',
+  instagramHandle: '@amexidetailing',
 }
 
 export const navLinks: NavLink[] = [

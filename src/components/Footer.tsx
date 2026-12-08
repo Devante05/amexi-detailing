@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from 'lucide-react'
 import { company, navLinks, services } from '../data/site'
 
 export default function Footer() {
@@ -36,6 +36,15 @@ export default function Footer() {
                 <MapPin className="h-4 w-4 text-accent" />
                 {company.serviceArea}
               </span>
+              <a
+                href={company.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 hover:text-white"
+              >
+                <Instagram className="h-4 w-4 text-accent" />
+                {company.instagramHandle}
+              </a>
             </div>
           </div>
 

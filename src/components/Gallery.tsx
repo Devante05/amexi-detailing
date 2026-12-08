@@ -1,6 +1,7 @@
-import { ImageIcon } from 'lucide-react'
+import { Check, ImageIcon, Instagram } from 'lucide-react'
 import Reveal from './Reveal'
-import { galleryItems } from '../data/site'
+import InstagramEmbed from './InstagramEmbed'
+import { company, galleryItems } from '../data/site'
 
 export default function Gallery() {
   return (
@@ -22,6 +23,46 @@ export default function Gallery() {
             </p>
           </Reveal>
         </div>
+
+        {/* Featured Instagram reel */}
+        <Reveal>
+          <div className="mt-12 grid items-center gap-8 overflow-hidden rounded-2xl border border-white/10 bg-ink-850/60 p-5 shadow-card sm:p-8 lg:grid-cols-[minmax(0,400px)_1fr] lg:gap-12">
+            <div className="mx-auto w-full max-w-[400px]">
+              <div className="overflow-hidden rounded-xl border border-white/10 bg-white">
+                <InstagramEmbed title="Amexi Detailing reel" />
+              </div>
+            </div>
+            <div>
+              <span className="eyebrow">Watch the process</span>
+              <h3 className="mt-4 font-display text-2xl font-bold leading-tight text-white sm:text-3xl">
+                From grime to glory, start to finish.
+              </h3>
+              <p className="muted mt-4 max-w-lg text-base leading-relaxed">
+                Behind every gleaming finish is a meticulous process. Watch a real Amexi detail unfold — no filters,
+                no shortcuts, just the work.
+              </p>
+              <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+                {['Safe wash & decontamination', 'Machine paint correction', 'Interior deep clean', 'Ceramic protection'].map(
+                  (point) => (
+                    <li key={point} className="flex items-center gap-2 text-sm text-zinc-300">
+                      <Check className="h-4 w-4 shrink-0 text-accent" />
+                      {point}
+                    </li>
+                  ),
+                )}
+              </ul>
+              <a
+                href={company.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost mt-7"
+              >
+                <Instagram className="h-4 w-4" />
+                Follow {company.instagramHandle}
+              </a>
+            </div>
+          </div>
+        </Reveal>
 
         <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px]">
           {galleryItems.map((item, index) => (
