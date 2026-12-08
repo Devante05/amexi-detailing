@@ -24,7 +24,7 @@ export default function Testimonials() {
                   “{t.quote}”
                 </blockquote>
                 <div className="mt-6 flex items-center gap-3 border-t border-white/5 pt-5">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-accent-gradient font-display text-sm font-bold text-ink-950">
+                  <span className="grid h-11 w-11 place-items-center rounded-full bg-accent-gradient font-display text-sm font-bold text-white">
                     {t.initials}
                   </span>
                   <div className="flex-1">

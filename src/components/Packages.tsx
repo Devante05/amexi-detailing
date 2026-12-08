@@ -32,7 +32,7 @@ export default function Packages() {
                 }`}
               >
                 {pkg.featured && (
-                  <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-accent-gradient px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink-950">
+                  <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-accent-gradient px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
                     <Star className="h-3 w-3 fill-current" />
                     Most popular
                   </span>

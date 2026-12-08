@@ -9,15 +9,8 @@ export default function Footer() {
       <div className="container-x py-14">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <a href="#top" className="flex items-center gap-2.5" aria-label={`${company.name} home`}>
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent-gradient shadow-glow">
-                <svg viewBox="0 0 24 24" className="h-5 w-5 text-ink-950" fill="currentColor" aria-hidden="true">
-                  <path d="M3 19 12 4l9 15h-4.4L12 11.4 7.4 19z" />
-                </svg>
-              </span>
-              <span className="font-display text-lg font-bold tracking-tight text-white">
-                Amexi<span className="text-accent">.</span>
-              </span>
+            <a href="#top" className="inline-flex" aria-label={`${company.name} home`}>
+              <img src="/logo.png" alt={company.name} width={624} height={159} className="h-10 w-auto" />
             </a>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-400">
               Premium mobile car detailing, paint correction, and ceramic coating. We bring the showroom to your

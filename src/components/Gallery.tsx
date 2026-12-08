@@ -81,7 +81,7 @@ export default function Gallery() {
                 </div>
                 <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-gradient-to-t from-ink-950 via-ink-950/70 to-transparent p-5">
                   <span className="font-display text-base font-semibold text-white">{item.title}</span>
-                  <span className="rounded-full border border-white/15 bg-ink-950/60 px-2.5 py-1 text-xs font-medium text-accent-soft">
+                  <span className="rounded-full border border-azure/30 bg-ink-950/60 px-2.5 py-1 text-xs font-medium text-azure-soft">
                     {item.tag}
                   </span>
                 </figcaption>

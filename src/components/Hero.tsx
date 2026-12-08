@@ -26,6 +26,10 @@ export default function Hero() {
         className="absolute -left-40 top-1/4 -z-10 h-96 w-96 rounded-full bg-accent/20 blur-[120px] animate-pulse-slow"
         aria-hidden="true"
       />
+      <div
+        className="absolute -right-32 top-1/3 -z-10 h-96 w-96 rounded-full bg-azure/20 blur-[120px] animate-pulse-slow"
+        aria-hidden="true"
+      />
 
       <div className="container-x relative flex min-h-[92vh] flex-col justify-center pb-16 pt-28 sm:pt-32 lg:min-h-screen">
         <div className="max-w-3xl">
@@ -37,7 +41,7 @@ export default function Hero() {
           <h1 className="heading-xl">
             A showroom shine,
             <br />
-            <span className="bg-accent-gradient bg-clip-text text-transparent">
+            <span className="bg-brand-text bg-clip-text text-transparent">
               delivered to your driveway.
             </span>
           </h1>

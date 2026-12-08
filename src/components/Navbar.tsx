@@ -4,15 +4,14 @@ import { company, navLinks } from '../data/site'
 
 function Logo() {
   return (
-    <a href="#top" className="group flex items-center gap-2.5" aria-label={`${company.name} home`}>
-      <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-accent-gradient shadow-glow">
-        <svg viewBox="0 0 24 24" className="h-5 w-5 text-ink-950" fill="currentColor" aria-hidden="true">
-          <path d="M3 19 12 4l9 15h-4.4L12 11.4 7.4 19z" />
-        </svg>
-      </span>
-      <span className="font-display text-lg font-bold tracking-tight text-white">
-        Amexi<span className="text-accent">.</span>
-      </span>
+    <a href="#top" className="inline-flex items-center" aria-label={`${company.name} home`}>
+      <img
+        src="/logo.png"
+        alt={company.name}
+        width={624}
+        height={159}
+        className="h-8 w-auto sm:h-9"
+      />
     </a>
   )
 }
@@ -43,6 +42,7 @@ export default function Navbar() {
           : 'border-b border-transparent bg-transparent'
       }`}
     >
+      <div className="flag-bar h-[3px] w-full" aria-hidden="true" />
       <nav className="container-x flex h-16 items-center justify-between sm:h-20" aria-label="Primary">
         <Logo />
 

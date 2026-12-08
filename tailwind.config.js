@@ -13,9 +13,14 @@ export default {
           600: '#262a32',
         },
         accent: {
-          DEFAULT: '#22d3ee',
-          soft: '#67e8f9',
-          deep: '#0891b2',
+          DEFAULT: '#ff2d3f',
+          soft: '#ff8a94',
+          deep: '#c1121f',
+        },
+        azure: {
+          DEFAULT: '#2f6bff',
+          soft: '#93b3ff',
+          deep: '#1d4ed8',
         },
       },
       fontFamily: {
@@ -23,11 +28,16 @@ export default {
         display: ['"Space Grotesk"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        glow: '0 0 40px -8px rgba(34, 211, 238, 0.35)',
+        glow: '0 0 40px -8px rgba(255, 45, 63, 0.45)',
         card: '0 20px 50px -20px rgba(0, 0, 0, 0.8)',
       },
       backgroundImage: {
-        'accent-gradient': 'linear-gradient(135deg, #22d3ee 0%, #0891b2 60%, #0e7490 100%)',
+        'accent-gradient': 'linear-gradient(135deg, #ff2d3f 0%, #c1121f 55%, #9f0f1a 100%)',
+        'flag-gradient': 'linear-gradient(90deg, #e11d2a 0%, #ffffff 50%, #1d4ed8 100%)',
+        'flag-stripe':
+          'linear-gradient(90deg, #e11d2a 0 33.33%, #ffffff 33.33% 66.66%, #1d4ed8 66.66% 100%)',
+        'brand-text':
+          'linear-gradient(92deg, #ff2d3f 0%, #ff9aa3 28%, #ffffff 50%, #93b3ff 72%, #2f6bff 100%)',
       },
       keyframes: {
         'fade-up': {
