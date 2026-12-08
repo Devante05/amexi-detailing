@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { Clock, Mail, MapPin, Phone, Send, CheckCircle2, AlertCircle } from 'lucide-react'
 import Reveal from './Reveal'
-import { company, packages } from '../data/site'
+import { company, packages, services } from '../data/site'
 
 type Status = 'idle' | 'submitting' | 'success' | 'error'
 
@@ -167,9 +167,20 @@ export default function Contact() {
                 >
                   {packages.map((pkg) => (
                     <option key={pkg.name} value={pkg.name}>
-                      {pkg.name} — {pkg.price} {pkg.unit}
+                      {pkg.name} — from {pkg.from}
                     </option>
                   ))}
+                  {services
+                    .filter((service) =>
+                      ['Paint Correction', 'Ceramic Coatings', 'Odor & Biohazard', 'Add-Ons & Extras', 'Maintenance'].includes(
+                        service.title,
+                      ),
+                    )
+                    .map((service) => (
+                      <option key={service.title} value={service.title}>
+                        {service.title} — from {service.from}
+                      </option>
+                    ))}
                   <option value="Not sure yet">Not sure yet — help me choose</option>
                 </select>
               </Field>

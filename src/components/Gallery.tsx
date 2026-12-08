@@ -1,4 +1,4 @@
-import { Check, ImageIcon, Instagram } from 'lucide-react'
+import { Check, Instagram } from 'lucide-react'
 import Reveal from './Reveal'
 import InstagramEmbed from './InstagramEmbed'
 import { company, galleryItems } from '../data/site'
@@ -18,8 +18,8 @@ export default function Gallery() {
           </div>
           <Reveal delay={140}>
             <p className="muted max-w-sm text-sm sm:text-right">
-              Real transformations from recent details. Swap these placeholders with your own before &amp; after
-              photos.
+              Real transformations from recent Amexi details — interior restorations, paint correction, and
+              ceramic-protected finishes.
             </p>
           </Reveal>
         </div>
@@ -66,20 +66,20 @@ export default function Gallery() {
 
         <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px]">
           {galleryItems.map((item, index) => (
-            <Reveal key={item.title} delay={index * 70} className={item.span}>
+            <Reveal key={item.title} delay={index * 50} className={item.span}>
               <figure className="group relative h-full min-h-[220px] overflow-hidden rounded-2xl border border-white/10 bg-ink-850">
-                <div
-                  className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(34,211,238,0.16),transparent_55%),radial-gradient(circle_at_80%_80%,rgba(8,145,178,0.14),transparent_50%)]"
-                  aria-hidden="true"
+                <img
+                  src={item.src}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div
-                  className="absolute inset-0 bg-[linear-gradient(115deg,transparent_45%,rgba(255,255,255,0.05)_50%,transparent_55%)] bg-[length:200%_100%] animate-shimmer"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/90 via-ink-950/10 to-transparent"
                   aria-hidden="true"
                 />
-                <div className="absolute inset-0 grid place-items-center text-zinc-600">
-                  <ImageIcon className="h-10 w-10 opacity-40" aria-hidden="true" />
-                </div>
-                <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-gradient-to-t from-ink-950 via-ink-950/70 to-transparent p-5">
+                <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 p-5">
                   <span className="font-display text-base font-semibold text-white">{item.title}</span>
                   <span className="rounded-full border border-crimson/30 bg-ink-950/60 px-2.5 py-1 text-xs font-medium text-crimson-soft">
                     {item.tag}

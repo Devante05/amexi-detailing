@@ -1,4 +1,4 @@
-import { Check, Star } from 'lucide-react'
+import { Star } from 'lucide-react'
 import Reveal from './Reveal'
 import { packages } from '../data/site'
 
@@ -15,8 +15,8 @@ export default function Packages() {
           </Reveal>
           <Reveal delay={140}>
             <p className="muted mt-4 text-lg">
-              Transparent starting prices. Final quote depends on vehicle size and condition — confirmed before we
-              start.
+              Transparent starting prices by vehicle size. Sedan pricing shown below — larger vehicles are quoted up
+              front and confirmed before we start.
             </p>
           </Reveal>
         </div>
@@ -42,17 +42,18 @@ export default function Packages() {
                 <p className="mt-1 text-sm text-zinc-400">{pkg.tagline}</p>
 
                 <div className="mt-6 flex items-end gap-1.5">
-                  <span className="font-display text-4xl font-bold text-white">{pkg.price}</span>
-                  <span className="pb-1 text-sm text-zinc-500">{pkg.unit}</span>
+                  <span className="pb-1 text-sm text-zinc-500">from</span>
+                  <span className="font-display text-4xl font-bold text-white">{pkg.from}</span>
                 </div>
+                <p className="mt-1 text-xs uppercase tracking-wide text-zinc-500">{pkg.duration}</p>
 
                 <div className="my-6 divider" />
 
                 <ul className="flex-1 space-y-3">
-                  {pkg.features.map((feature) => (
-                    <li key={feature} className="flex items-start gap-2.5 text-sm text-zinc-300">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                      {feature}
+                  {pkg.prices.map((row) => (
+                    <li key={row.label} className="flex items-center justify-between gap-4 text-sm">
+                      <span className="text-zinc-400">{row.label}</span>
+                      <span className="font-semibold text-white">{row.price}</span>
                     </li>
                   ))}
                 </ul>

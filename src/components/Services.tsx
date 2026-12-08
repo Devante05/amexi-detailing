@@ -1,15 +1,17 @@
-import { Car, Check, Droplets, Sparkles, Sun, Wrench, Shield } from 'lucide-react'
+import { Car, Check, Droplets, Gauge, Sparkle, Sparkles, Shield, Wind, Wrench } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import Reveal from './Reveal'
 import { services } from '../data/site'
 
 const iconMap: Record<string, LucideIcon> = {
   sparkles: Sparkles,
+  sparkle: Sparkle,
   shield: Shield,
   droplets: Droplets,
   wrench: Wrench,
-  sun: Sun,
   car: Car,
+  wind: Wind,
+  gauge: Gauge,
 }
 
 export default function Services() {
@@ -31,12 +33,12 @@ export default function Services() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => {
             const Icon = iconMap[service.icon] ?? Sparkles
             return (
-              <Reveal key={service.title} delay={index * 70}>
-                <article className="card group relative h-full overflow-hidden p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-glow">
+              <Reveal key={service.title} delay={index * 60}>
+                <article className="card group relative flex h-full flex-col overflow-hidden p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-glow">
                   <div
                     className="pointer-events-none absolute -right-8 -top-8 h-28 w-28 rounded-full bg-accent/10 blur-2xl transition-opacity duration-300 group-hover:opacity-100 opacity-0"
                     aria-hidden="true"
@@ -45,6 +47,12 @@ export default function Services() {
                     <Icon className="h-6 w-6" />
                   </div>
                   <h3 className="font-display text-xl font-semibold text-white">{service.title}</h3>
+                  <div className="mt-2 flex flex-wrap items-center gap-2 text-xs">
+                    <span className="rounded-full border border-accent/30 bg-accent/10 px-2 py-0.5 font-semibold text-accent-soft">
+                      from {service.from}
+                    </span>
+                    <span className="text-zinc-500">{service.duration}</span>
+                  </div>
                   <p className="mt-3 text-sm leading-relaxed text-zinc-400">{service.description}</p>
                   <ul className="mt-5 space-y-2">
                     {service.points.map((point) => (

@@ -31,7 +31,7 @@ public/hero-bg.jpg
 
 Drop your generated **Higgsfield** image there (recommended ~2400×1350, dark-toned so the white text stays readable). No code changes needed — it is already wired up in `src/components/Hero.tsx` with dark gradient overlays on top for contrast. If the file is missing, the layered gradients render on their own.
 
-Swap the gallery placeholders in `src/data/site.ts` (`galleryItems`) and component art similarly when you have real photos.
+Real gallery photos live in `public/gallery/` and are wired up via `galleryItems` in `src/data/site.ts` (sourced from the client's Urable virtual shop). Add or swap images there.
 
 ## Content
 
